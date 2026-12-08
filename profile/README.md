@@ -1,4 +1,4 @@
-<img style="width:100%" alt="edu_hero" src="https://github.com/learning-commons-org/.github/blob/main/assets/org_hero_2.jpg" />
+<img style="width:100%" alt="Learning Commons - Scaling proven learning practices" src="https://github.com/learning-commons-org/.github/blob/main/assets/org_hero_2.jpg" />
 <p align="center">
  <a href="https://platform.learningcommons.org/" target="_blank">Learning Commons Platform</a>
   •
@@ -18,14 +18,12 @@ We’re building AI infrastructure tools to help edtech tools align more closely
 
 [Learning Commons Platform](https://platform.learningcommons.org): Get API keys for Knowledge Graph's API and MCP server, see how datasets connect in the Knowledge Graph Explorer, and run your own text through the Evaluators Playground.
 
-[Learn more](https://learningcommons.org/for-developers/?utm_source=github&utm_medium=overview) about our developer tools. 
-
 Check out our [technical docs](https://docs.learningcommons.org/).
 
 ## **🚀 Tell us how you’re using our resources**
 Whether it's a prototype, a product feature, or an experiment, your use case gives us valuable insight into real-world applications — and helps shape what we build next. We’re excited to learn from what you’re building.  
 
- **👉 [Share your work with us](https://docs.google.com/forms/d/e/1FAIpQLScvyzs1_wYTzc03iQfxQWKWZjn2i1c5OZh4rMsfMpyMMMtSyg/viewform)**
+ **👉 [Fill out this Google Form to share your work](https://docs.google.com/forms/d/e/1FAIpQLScvyzs1_wYTzc03iQfxQWKWZjn2i1c5OZh4rMsfMpyMMMtSyg/viewform)**
 
 
 ## **💬 Support & feedback**
