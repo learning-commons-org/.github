@@ -10,10 +10,10 @@
 
 We’re building AI infrastructure tools to help edtech tools align more closely with teaching and learning best practices. Our tools focus on improving and evaluating LLM output to ensure AI-powered products are pedagogically sound, standards-aligned, and grounded in research.
 
-- [Knowledge Graph](https://github.com/learning-commons-org/knowledge-graph): Improve the accuracy of AI outputs through a structured network of datasets across curricula, state academic standards, and learning science research. Developers can leverage the knowledge graph to improve accuracy, comprehensiveness, and instructional coherence.
-- [Evaluators](https://github.com/learning-commons-org/evaluators): Assess the instructional quality of educational AI outputs through research-backed educational rubrics and expert-designed scoring systems. With standardized evaluation frameworks and metrics, these tools help assess whether AI-generated content meets high standards of accuracy, pedagogical soundness, and effectiveness.
-- [Agent Skills](https://github.com/learning-commons-org/agent-skills): Produce high-quality, standards-aligned teaching materials through open skills that encode strong instructional practice into common teacher workflows. Each skill packages the instructions, references, and guardrails an AI agent needs to reliably complete a teacher task, producing consistent, classroom-ready results. Grounded in learning science, the skills work on their own and get better when connected to Knowledge Graph.
-- [Learning Commons Platform](https://platform.learningcommons.org): Get API keys for Knowledge Graph's API and MCP server, see how datasets connect in the Knowledge Graph Explorer, and run your own text through the Evaluators Playground.
+- [Knowledge Graph](https://github.com/learning-commons-org/knowledge-graph) ([Knowledge Graph docs](https://docs.learningcommons.org/knowledge-graph)): Improve the accuracy of AI outputs through a structured network of datasets across curricula, state academic standards, and learning science research. Developers can leverage the knowledge graph to improve accuracy, comprehensiveness, and instructional coherence.
+- [Evaluators](https://github.com/learning-commons-org/evaluators) ([Evaluators docs](https://docs.learningcommons.org/evaluators)): Assess the instructional quality of educational AI outputs through research-backed educational rubrics and expert-designed scoring systems. With standardized evaluation frameworks and metrics, these tools help assess whether AI-generated content meets high standards of accuracy, pedagogical soundness, and effectiveness.
+- [Agent Skills](https://github.com/learning-commons-org/agent-skills) ([Agent Skills docs](https://docs.learningcommons.org/agent-skills)): Produce high-quality, standards-aligned teaching materials through open skills that encode strong instructional practice into common teacher workflows. Each skill packages the instructions, references, and guardrails an AI agent needs to reliably complete a teacher task, producing consistent, classroom-ready results. Grounded in learning science, the skills work on their own and get better when connected to Knowledge Graph.
+- [Learning Commons Platform](https://platform.learningcommons.org) ([Platform docs](https://docs.learningcommons.org/platform)): Get API keys for Knowledge Graph's API and MCP server, see how datasets connect in the Knowledge Graph Explorer, and run your own text through the Evaluators Playground.
 Check out our [technical docs](https://docs.learningcommons.org/).
 
 ## Tell us how you’re using our resources
@@ -36,12 +36,6 @@ If you believe you have found a security issue, please responsibly disclose by c
 
 ## Disclaimer
 
-The resources provided in this repository are made available "as-is", without warranties or guarantees of any kind. They may contain inaccuracies, limitations, or other constraints depending on the context of use. Use of these resources is subject to [our Terms of Use](https://learningcommons.org/terms-of-use/).
+Use of these resources is subject to [our Terms of Use](https://learningcommons.org/terms-of-use/).
 
-By accessing or using these resources, you acknowledge that:
-
-- You are responsible for evaluating their suitability for your specific use case.
-- Learning Commons makes no representations about the accuracy, completeness, or fitness of these resources for any particular purpose.
-- Any use of the materials is at your own risk, and Learning Commons is not liable for any direct or indirect consequences that may result.
-
-Please refer to each resource’s README, license, and associated docs for any additional limitations, attribution requirements, or guidance specific to that resource.
+Refer to each resource’s README, license, and docs for additional limitations, attribution requirements, or guidance.
