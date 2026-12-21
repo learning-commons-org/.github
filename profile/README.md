@@ -35,7 +35,7 @@ For questions or feedback, please open an issue in the repository or reach out t
 
 If you believe you have found a security issue, please responsibly disclose by contacting us at [security@learningcommons.org](mailto:security@learningcommons.org).
 
-## Terms of use
+## Terms and license
 
 Use of these resources is subject to [our Terms of Use](https://learningcommons.org/terms-of-use/).
 
