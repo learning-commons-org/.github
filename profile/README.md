@@ -25,11 +25,11 @@ Sign up for a <a href="https://platform.learningcommons.org" target="_blank">Lea
 
 ## Support & feedback
 
-Tell us how you’re using our resources! Whether it's a prototype, a product feature, or an experiment, your use case gives us valuable insight into real-world applications — and helps shape what we build next. We’re excited to learn from what you’re building.
+Tell us how you’re using our resources. Whether it's a prototype, a product feature, or an experiment, your use case gives us valuable insight into real-world applications and helps shape what we build next.
 
 **👉 [Fill out this Google Form to share your work](https://docs.google.com/forms/d/e/1FAIpQLScvyzs1_wYTzc03iQfxQWKWZjn2i1c5OZh4rMsfMpyMMMtSyg/viewform)**
 
-For questions or feedback, please open an issue in the repository or reach out to us at [support@learningcommons.org](mailto:support@learningcommons.org).
+For questions or feedback, open an issue in the repository or reach out to us at [support@learningcommons.org](mailto:support@learningcommons.org).
 
 ## Reporting security issues
 
